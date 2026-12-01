@@ -15,3 +15,13 @@ body {
     border-radius: 50%;
     object-fit: cover;
 }
+nav {
+    background-color: #2459a6;
+    padding: 20px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
