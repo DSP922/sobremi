@@ -4,3 +4,8 @@ body {
     margin: 0;
     text-align: center;
 }
+#inicio {
+    background-color: #172b4d;
+    color: white;
+    padding: 40px;
+}
