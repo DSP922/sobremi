@@ -25,3 +25,12 @@ nav a {
     margin: 0 15px;
     font-weight: bold;
 }
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 40px;
+    border-radius: 10px;
+}
+h2 {
+    color: #172b4d;
+}    
